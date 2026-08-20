@@ -20,8 +20,6 @@
 
 **GlucoLumin-AI** investigates whether **Photoplethysmography (PPG)** — the same optical technology behind smartwatch heart-rate sensors — can be used to estimate blood glucose levels without a single drop of blood. The project pairs a low-cost **ESP32** sensing rig with a Python-based ML pipeline and a live **Streamlit** dashboard, turning raw optical waveforms into real-time glucose predictions.
 
-> ⚠️ **Disclaimer:** This is a research/educational prototype only. It is **not** a medical device and must not be used for diagnosis, monitoring, or treatment decisions.
-
 ---
 
 ## 🚀 Features
