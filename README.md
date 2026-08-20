@@ -134,10 +134,3 @@ This project builds on published research into estimating blood glucose using **
 
 ---
 
-<div align="center">
-
-**⚠️ Research & Educational Prototype — Not for Medical Diagnosis or Treatment**
-
-Made with 🩸 + 🤖 by [Pavan Bendre R](https://github.com/pavanbr593)
-
-</div>
