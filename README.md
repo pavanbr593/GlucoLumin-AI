@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🩸 GlucoLumin-AI
+#  GlucoLumin-AI
 
 ### Non-Invasive Blood Glucose Estimation using PPG Signals & Machine Learning
 
